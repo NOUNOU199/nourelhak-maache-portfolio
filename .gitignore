@@ -40,5 +40,3 @@ next-env.d.ts
 /.wrangler/
 /outputs/
 /work/
-/.impeccable/review/
-/public/projects/*-full.jpg
